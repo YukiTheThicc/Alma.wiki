@@ -1,5 +1,3 @@
-# Release Features
-
 Here is the list with the current WIP and previous releases and their intended or implemented features, respectively.
 
 ***
