@@ -9,10 +9,8 @@ This is the first, minimal functionality release for Alma. The basic features fo
 * [x] Add creation of `Entity` with any amount of `Component` within the model
 * [x] Add removal of `Entity` from the model
 * [ ] Add modification of any `Entity` composition
-* [x] Add queries of all `Entity` by their archetype
 * [x] Add queries of all `Entity` that contain a set of `Component` types 
 * [ ] Add states to `Entity`
-* [ ] Add modification of `Entity` states
 * [ ] Add `Entity` queries by their state
 * [ ] Add creation and addition of `Systems` to the model
 * [ ] Schedule `Systems` to be executed in order of priority
